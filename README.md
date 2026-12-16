@@ -2,11 +2,11 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Russo+One&weight=700&size=28&duration=3000&pause=1000&color=C9A227&center=true&vCenter=true&random=false&width=600&lines=FULL-STACK+AI+SYSTEMS+ENGINEER;BUILDING+CLOUD-NATIVE+INTELLIGENCE;TURNING+IDEAS+INTO+DEPLOYED+REALITY)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Russo+One&weight=700&size=28&duration=3000&pause=1000&color=6FA8E8&center=true&vCenter=true&random=false&width=600&lines=FULL-STACK+AI+SYSTEMS+ENGINEER;BUILDING+CLOUD-NATIVE+INTELLIGENCE;TURNING+IDEAS+INTO+DEPLOYED+REALITY)](https://git.io/typing-svg)
 
 **Full-Stack AI Systems Engineer** • **Production AI • Cloud Native • Deployed**
 
-![MS](https://img.shields.io/badge/M.S._Information_Systems_Management-Stanton_University-14213D?style=flat-square)
+![MS](https://img.shields.io/badge/M.S._Information_Systems_Management-Stanton_University-1E4D8C?style=flat-square)
 
 </div>
 
@@ -46,12 +46,12 @@ Data in, business insights out. AI that drives decisions and revenue.
 
 > *Detection rate improved from 2.9% to 86-100% across fraud types.*
 
-![Featured](https://img.shields.io/badge/FEATURED-FFD700?style=for-the-badge&logoColor=black)
+![Featured](https://img.shields.io/badge/FEATURED-6FA8E8?style=for-the-badge&logoColor=black)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![GCP](https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![Production](https://img.shields.io/badge/PRODUCTION-14213D?style=for-the-badge&logoColor=white)
+![Production](https://img.shields.io/badge/PRODUCTION-1E4D8C?style=for-the-badge&logoColor=white)
 
 A deep learning platform that reframes fraud detection from binary classification to multi-class analysis. Each fraud type leaves a distinct signature that binary models miss.
 
@@ -146,7 +146,7 @@ Each VM startup triggers an automated notification containing the dashboard URL.
 
 <div align="center">
 
-[![Repo](https://img.shields.io/badge/VIEW_REPO-14213D?style=for-the-badge&logo=github&logoColor=white)](./defender)
+[![Repo](https://img.shields.io/badge/VIEW_REPO-1E4D8C?style=for-the-badge&logo=github&logoColor=white)](./defender)
 
 </div>
 
@@ -156,11 +156,11 @@ Each VM startup triggers an automated notification containing the dashboard URL.
 
 > *AI assistant for cloud architecture and banking, deployed in production.*
 
-![Featured](https://img.shields.io/badge/FEATURED-FFD700?style=for-the-badge&logoColor=black)
+![Featured](https://img.shields.io/badge/FEATURED-6FA8E8?style=for-the-badge&logoColor=black)
 ![RAG](https://img.shields.io/badge/RAG-8E75B2?style=for-the-badge&logoColor=white)
 ![Full Stack](https://img.shields.io/badge/FULL_STACK-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![GCP](https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
-![Production](https://img.shields.io/badge/PRODUCTION-14213D?style=for-the-badge&logoColor=white)
+![Production](https://img.shields.io/badge/PRODUCTION-1E4D8C?style=for-the-badge&logoColor=white)
 
 A hybrid AI system for cloud computing guidance and banking expertise, covering GCP infrastructure questions and financial analysis.
 
@@ -199,7 +199,7 @@ A hybrid AI system for cloud computing guidance and banking expertise, covering 
 
 <div align="center">
 
-[![Repo](https://img.shields.io/badge/VIEW_REPO-14213D?style=for-the-badge&logo=github&logoColor=white)](./momentum-ai)
+[![Repo](https://img.shields.io/badge/VIEW_REPO-1E4D8C?style=for-the-badge&logo=github&logoColor=white)](./momentum-ai)
 
 </div>
 
@@ -211,7 +211,7 @@ A hybrid AI system for cloud computing guidance and banking expertise, covering 
 
 ![Kubernetes](https://img.shields.io/badge/KUBERNETES-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![GCP](https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
-![Production](https://img.shields.io/badge/PRODUCTION-14213D?style=for-the-badge&logoColor=white)
+![Production](https://img.shields.io/badge/PRODUCTION-1E4D8C?style=for-the-badge&logoColor=white)
 
 Re-architected from prototype to a fully containerized platform supporting concurrent multi-user workloads.
 
@@ -299,7 +299,7 @@ End-to-end ML pipeline combining TensorFlow regression with Apache Kafka for liv
 
 <div align="center">
 
-[![Repo](https://img.shields.io/badge/VIEW_REPO-14213D?style=for-the-badge&logo=github&logoColor=white)](./sales-prediction)
+[![Repo](https://img.shields.io/badge/VIEW_REPO-1E4D8C?style=for-the-badge&logo=github&logoColor=white)](./sales-prediction)
 
 </div>
 
@@ -311,7 +311,7 @@ End-to-end ML pipeline combining TensorFlow regression with Apache Kafka for liv
 
 ![LSTM](https://img.shields.io/badge/LSTM-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/SCIKIT_LEARN-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Finance](https://img.shields.io/badge/FINANCE-14213D?style=for-the-badge&logoColor=white)
+![Finance](https://img.shields.io/badge/FINANCE-1E4D8C?style=for-the-badge&logoColor=white)
 
 A financial analysis project combining technical indicators, risk metrics, Monte Carlo simulation, and deep learning to analyze and predict Apple stock behavior using five years of historical data.
 
@@ -342,7 +342,7 @@ A financial analysis project combining technical indicators, risk metrics, Monte
 
 <div align="center">
 
-[![Repo](https://img.shields.io/badge/VIEW_REPO-14213D?style=for-the-badge&logo=github&logoColor=white)](./aapl-stock-analysis)
+[![Repo](https://img.shields.io/badge/VIEW_REPO-1E4D8C?style=for-the-badge&logo=github&logoColor=white)](./aapl-stock-analysis)
 
 </div>
 
@@ -363,7 +363,7 @@ I welcome conversations about cloud architecture, production AI systems, and job
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/angelogustilo)
-[![Email](https://img.shields.io/badge/Email-14213D?style=for-the-badge&logo=gmail&logoColor=white)](mailto:angelogustilo19@gmail.com)
+[![Email](https://img.shields.io/badge/Email-1E4D8C?style=for-the-badge&logo=gmail&logoColor=white)](mailto:angelogustilo19@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/angelogustilo19)
 
 </div>
