@@ -2,25 +2,27 @@
 
 <div align="center">
 
-**I don't just build AI systems. I ship them.**
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Russo+One&weight=700&size=28&duration=3000&pause=1000&color=C9A227&center=true&vCenter=true&random=false&width=600&lines=FULL-STACK+AI+SYSTEMS+ENGINEER;BUILDING+CLOUD-NATIVE+INTELLIGENCE;TURNING+IDEAS+INTO+DEPLOYED+REALITY)](https://git.io/typing-svg)
 
-![MS](https://img.shields.io/badge/M.S._Information_Systems_Management-Stanton_University-16A085?style=flat-square)
+**Full-Stack AI Systems Engineer** • **Production AI • Cloud Native • Deployed**
+
+![MS](https://img.shields.io/badge/M.S._Information_Systems_Management-Stanton_University-14213D?style=flat-square)
 
 </div>
 
 <img src="assets/divider.svg">
 
-## THE SHORT VERSION
+## SUMMARY
 
-I architect and deploy production AI systems on cloud infrastructure. Not demos. Not notebooks. **Real systems** with auth, persistence, orchestration, and users hitting them concurrently.
+I architect and deploy production AI systems on cloud infrastructure, with authentication, persistence, orchestration, and concurrent multi-user access.
 
-My sweet spot? Taking an idea from "wouldn't it be cool if..." to a containerized, Kubernetes-orchestrated reality running on GCP - often at zero infrastructure cost.
+My focus is taking an AI system from prototype to a containerized, Kubernetes-orchestrated deployment on GCP, with attention to infrastructure cost.
 
-Data in. Business insights out. AI that doesn't just predict - it **drives decisions and revenue.**
+Data in, business insights out. AI that drives decisions and revenue.
 
 <img src="assets/divider.svg">
 
-## TECH I SHIP WITH
+## TECHNOLOGIES
 
 <div align="center">
 
@@ -32,7 +34,7 @@ Data in. Business insights out. AI that doesn't just predict - it **drives decis
 
 <img src="assets/divider.svg">
 
-## WHAT I'VE BUILT
+## PROJECTS
 
 <div align="center">
 
@@ -42,21 +44,19 @@ Data in. Business insights out. AI that doesn't just predict - it **drives decis
 
 ### DEFENDER - AI-Powered Banking Fraud Prevention
 
-> *From 2.9% to 86-100% detection rate. That's a 32x improvement.*
+> *Detection rate improved from 2.9% to 86-100% across fraud types.*
 
 ![Featured](https://img.shields.io/badge/FEATURED-FFD700?style=for-the-badge&logoColor=black)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![GCP](https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![Production](https://img.shields.io/badge/PRODUCTION-16A085?style=for-the-badge&logoColor=white)
-![IEEE](https://img.shields.io/badge/IEEE_CIFEr_2026-Submitted-00629B?style=for-the-badge)
+![Production](https://img.shields.io/badge/PRODUCTION-14213D?style=for-the-badge&logoColor=white)
 
-A comprehensive deep learning platform that reframes fraud detection from binary classification to multi-class analysis - because
-fraudsters mimic normal transactions, but each fraud type leaves a unique signature.
+A deep learning platform that reframes fraud detection from binary classification to multi-class analysis. Each fraud type leaves a distinct signature that binary models miss.
 
 <details>
-<summary><b>SEE IT IN ACTION</b></summary>
+<summary><b>SCREENSHOTS</b></summary>
 
 <div align="center">
 
@@ -98,13 +98,13 @@ fraudsters mimic normal transactions, but each fraud type leaves a unique signat
 
 <br>
 
-Not localhost. Not a demo. **Actually running on GCP.**
+Deployed on GCP with automated operations.
 
 <div align="center">
 <img src="defender/assets/vm-production-running.png" alt="Production VM Running on GCP" width="700"/>
 </div>
 
-VM boots? I get an email with the dashboard URL. Zero manual checking.
+Each VM startup triggers an automated notification containing the dashboard URL.
 
 <div align="center">
 <img src="defender/assets/vm-startup-notification.png" alt="Automated Startup Notification" width="500"/>
@@ -113,14 +113,13 @@ VM boots? I get an email with the dashboard URL. Zero manual checking.
 </details>
 
 <details>
-<summary><b>SEE WHAT'S UNDER THE HOOD</b></summary>
+<summary><b>TECHNICAL DETAILS</b></summary>
 
 <br>
 
-**THE PROBLEM:** Traditional binary fraud detection hit a ceiling at 2.9%. Fraudsters are too good at looking normal.
+**PROBLEM:** Traditional binary fraud detection plateaued at 2.9% detection. Fraudulent transactions are often indistinguishable from normal activity under a binary label.
 
-**THE BREAKTHROUGH:** Stop asking "is this fraud?" Start asking "what TYPE of fraud is this?" Multi-class classification exposes patterns
-that binary approaches miss completely.
+**APPROACH:** Classify the type of fraud rather than only whether fraud is present. Multi-class classification exposes patterns that binary approaches miss.
 
 **SCALE:**
 - 40,000 banking transactions across 4 channels (ATM, POS, Digital, Branch)
@@ -133,7 +132,7 @@ that binary approaches miss completely.
 - Ensemble prediction combining XGBoost, Neural Network, and Isolation Forest
 - Real-time risk scoring API with cost-benefit threshold optimization (0.30 threshold, 0.4% FPR)
 - 9-page interactive Streamlit dashboard with Plotly visualizations
-- Full production deployment on GCP Kubernetes - under $25/month
+- Production deployment on GCP Kubernetes at under $25/month
 
 **RESULTS:**
 - Binary classification baseline: 2.9% detection
@@ -145,39 +144,28 @@ that binary approaches miss completely.
 
 </details>
 
-<details>
-<summary><b>IEEE CIFEr 2026 — Tokyo</b></summary>
-
-<br>
-
-Paper submitted to the IEEE Conference on Computational Intelligence in Financial Engineering and Economics. 11 fraud typologies. 93.3% detection rate.
-
-[![PDF](https://img.shields.io/badge/VIEW_PAPER-00629B?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./defender/assets/IEEE_CIFEr_2026_Submission.pdf)
-
-</details>
-
 <div align="center">
 
-[![Repo](https://img.shields.io/badge/VIEW_REPO-16A085?style=for-the-badge&logo=github&logoColor=white)](./defender)
+[![Repo](https://img.shields.io/badge/VIEW_REPO-14213D?style=for-the-badge&logo=github&logoColor=white)](./defender)
 
 </div>
 
 ---
 
-### MOMENTUM AI - Cloud Computing & Banking Expert
+### MOMENTUM AI - Cloud Computing & Banking Assistant
 
-> *Enterprise-grade AI that speaks cloud architecture and banking - deployed in production.*
+> *AI assistant for cloud architecture and banking, deployed in production.*
 
 ![Featured](https://img.shields.io/badge/FEATURED-FFD700?style=for-the-badge&logoColor=black)
 ![RAG](https://img.shields.io/badge/RAG-8E75B2?style=for-the-badge&logoColor=white)
 ![Full Stack](https://img.shields.io/badge/FULL_STACK-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![GCP](https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
-![Production](https://img.shields.io/badge/PRODUCTION-16A085?style=for-the-badge&logoColor=white)
+![Production](https://img.shields.io/badge/PRODUCTION-14213D?style=for-the-badge&logoColor=white)
 
-A hybrid AI system built for cloud computing guidance and banking expertise, handling everything from GCP infrastructure questions to financial analysis with precision.
+A hybrid AI system for cloud computing guidance and banking expertise, covering GCP infrastructure questions and financial analysis.
 
 <details>
-<summary><b>SEE IT IN ACTION</b></summary>
+<summary><b>SCREENSHOTS</b></summary>
 
 <div align="center">
 <img src="assets/momentum-login.png" alt="Momentum AI Login" width="500"/>
@@ -190,20 +178,20 @@ A hybrid AI system built for cloud computing guidance and banking expertise, han
 </details>
 
 <details>
-<summary><b>SEE WHAT'S UNDER THE HOOD</b></summary>
+<summary><b>TECHNICAL DETAILS</b></summary>
 
 <br>
 
-**THE PROBLEM:** Users need expert guidance on cloud architecture AND banking concepts - but most AI systems lack domain-specific depth.
+**PROBLEM:** Users need guidance on both cloud architecture and banking concepts, and most AI systems lack depth in both domains.
 
-**THE SOLUTION:** Intent detection that routes queries to specialized engines for cloud computing (GCP, Kubernetes, infrastructure) or banking expertise (financial analysis, loan calculations) with RAG enhancement.
+**APPROACH:** Intent detection routes queries to specialized engines for cloud computing (GCP, Kubernetes, infrastructure) or banking (financial analysis, loan calculations), with RAG enhancement.
 
 **KEY ENGINEERING:**
-- Multi-tier LLM fallback: Gemini 2.5 Flash → GPT-3.5 → Ollama (never fails silently)
+- Multi-tier LLM fallback: Gemini 2.5 Flash → GPT-3.5 → Ollama
 - FAISS vector search for retrieval-augmented responses
-- Per-user auth, chat history, and session persistence
+- Per-user authentication, chat history, and session persistence
 - Command palette with keyboard shortcuts (Cmd/Ctrl+K)
-- Full CI/CD via GitHub Actions → Docker → K3s on GCP
+- CI/CD via GitHub Actions → Docker → K3s on GCP
 
 **STACK:** FastAPI | React 18 | Material-UI | MySQL | Kubernetes | Traefik | GCP
 
@@ -211,7 +199,7 @@ A hybrid AI system built for cloud computing guidance and banking expertise, han
 
 <div align="center">
 
-[![Repo](https://img.shields.io/badge/VIEW_REPO-16A085?style=for-the-badge&logo=github&logoColor=white)](./momentum-ai)
+[![Repo](https://img.shields.io/badge/VIEW_REPO-14213D?style=for-the-badge&logo=github&logoColor=white)](./momentum-ai)
 
 </div>
 
@@ -219,16 +207,16 @@ A hybrid AI system built for cloud computing guidance and banking expertise, han
 
 ### CLOUD-NATIVE RAG PLATFORM
 
-> *Production-grade retrieval-augmented generation. Not a Jupyter notebook - an actual deployed system.*
+> *Production-grade retrieval-augmented generation, deployed on Kubernetes.*
 
 ![Kubernetes](https://img.shields.io/badge/KUBERNETES-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![GCP](https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
-![Production](https://img.shields.io/badge/PRODUCTION-16A085?style=for-the-badge&logoColor=white)
+![Production](https://img.shields.io/badge/PRODUCTION-14213D?style=for-the-badge&logoColor=white)
 
-Re-architected from prototype to fully containerized platform handling concurrent multi-user workloads.
+Re-architected from prototype to a fully containerized platform supporting concurrent multi-user workloads.
 
 <details>
-<summary><b>SEE IT IN ACTION</b></summary>
+<summary><b>SCREENSHOTS</b></summary>
 
 <div align="center">
 <img src="assets/k8s-deployment.png" alt="Kubernetes Deployment on GCP" width="700"/>
@@ -237,27 +225,27 @@ Re-architected from prototype to fully containerized platform handling concurren
 </details>
 
 <details>
-<summary><b>SEE WHAT'S UNDER THE HOOD</b></summary>
+<summary><b>TECHNICAL DETAILS</b></summary>
 
 <br>
 
-**THE CHALLENGE:** Turn a working prototype into something that survives real users, real load, and real production conditions.
+**CHALLENGE:** Turn a working prototype into a system that handles real users, real load, and production conditions.
 
 **WHAT I BUILT:**
 - FastAPI backend with authenticated REST endpoints for conversational AI
 - Gemini 2.5 Flash integration with structured reasoning pipelines
 - System prompts constrained for domain-specific responses (cloud architecture, finance)
-- React frontend deployed as K8s-managed service
-- MySQL with persistent volumes - data survives pod restarts
-- Traefik ingress exposing the whole thing securely to the internet
+- React frontend deployed as a Kubernetes-managed service
+- MySQL with persistent volumes, so data survives pod restarts
+- Traefik ingress exposing the application securely
 
-**BATTLE SCARS (PROBLEMS I SOLVED):**
-- Container image pull auth failures
-- K8s DNS and service resolution nightmares
+**ISSUES RESOLVED:**
+- Container image pull authentication failures
+- Kubernetes DNS and service resolution
 - Environment variable injection mismatches
-- Database connectivity edge cases under concurrent load
+- Database connectivity under concurrent load
 
-**RESULT:** Multi-user deployment validated live. Zero crashes. Zero data loss.
+**RESULT:** Multi-user deployment validated in production with no crashes and no data loss.
 
 </details>
 
@@ -265,7 +253,7 @@ Re-architected from prototype to fully containerized platform handling concurren
 
 ### SALES PREDICTION WITH REAL-TIME KAFKA STREAMING
 
-> *Predict sales. Stream predictions. Monitor in real-time.*
+> *Predict sales, stream predictions, and monitor them in real time.*
 
 ![TensorFlow](https://img.shields.io/badge/TENSORFLOW-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![Kafka](https://img.shields.io/badge/KAFKA-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
@@ -274,7 +262,7 @@ Re-architected from prototype to fully containerized platform handling concurren
 End-to-end ML pipeline combining TensorFlow regression with Apache Kafka for live prediction streaming and monitoring.
 
 <details>
-<summary><b>SEE IT IN ACTION</b></summary>
+<summary><b>SCREENSHOTS</b></summary>
 
 <div align="center">
 <img src="assets/sales-prediction-analysis.png" alt="Sales Prediction Analysis" width="700"/>
@@ -285,25 +273,25 @@ End-to-end ML pipeline combining TensorFlow regression with Apache Kafka for liv
 </details>
 
 <details>
-<summary><b>SEE WHAT'S UNDER THE HOOD</b></summary>
+<summary><b>TECHNICAL DETAILS</b></summary>
 
 <br>
 
-**THE GOAL:** Predict aggregated sales performance and stream predictions in real-time for live monitoring.
+**GOAL:** Predict aggregated sales performance and stream predictions in real time for monitoring.
 
 **DATA PROCESSING:**
-- EDA on 500 customer transaction records revealing seasonality patterns, marketing ROI, and churn demographics
-- Missing value imputation and outlier removal using IQR method
+- EDA on 500 customer transaction records covering seasonality, marketing ROI, and churn demographics
+- Missing value imputation and outlier removal using the IQR method
 - Feature engineering informed by correlation analysis
 
 **ML PIPELINE:**
 - Linear regression baseline for interpretability
-- TensorFlow neural network (2 hidden layers) capturing non-linear relationships between marketing spend, seasonality, and sales
+- TensorFlow neural network (2 hidden layers) modeling non-linear relationships between marketing spend, seasonality, and sales
 
 **REAL-TIME STREAMING:**
-- Kafka message broker streams 81 prediction records to `sales_predictions` topic
+- Kafka message broker streams 81 prediction records to the `sales_predictions` topic
 - Kafdrop web UI visualizes predictions with error analysis
-- Schema includes prediction index, predicted/actual sales, and error metrics
+- Message schema includes prediction index, predicted and actual sales, and error metrics
 
 **STACK:** TensorFlow | Pandas | Apache Kafka | Kafdrop | Docker | Docker Compose
 
@@ -311,28 +299,28 @@ End-to-end ML pipeline combining TensorFlow regression with Apache Kafka for liv
 
 <div align="center">
 
-[![Repo](https://img.shields.io/badge/VIEW_REPO-16A085?style=for-the-badge&logo=github&logoColor=white)](./sales-prediction)
+[![Repo](https://img.shields.io/badge/VIEW_REPO-14213D?style=for-the-badge&logo=github&logoColor=white)](./sales-prediction)
 
 </div>
 
 ---
 
-### AAPL STOCK ANALYSIS - My First Project
+### AAPL STOCK ANALYSIS
 
-> *Where it all started - predicting Apple stock with ML before I knew what Kubernetes was.*
+> *My first project: predicting Apple stock with machine learning.*
 
 ![LSTM](https://img.shields.io/badge/LSTM-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/SCIKIT_LEARN-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Finance](https://img.shields.io/badge/FINANCE-16A085?style=for-the-badge&logoColor=white)
+![Finance](https://img.shields.io/badge/FINANCE-14213D?style=for-the-badge&logoColor=white)
 
-A comprehensive financial analysis project combining technical indicators, risk metrics, Monte Carlo simulation, and deep learning to analyze and predict Apple stock behavior using five years of historical data.
+A financial analysis project combining technical indicators, risk metrics, Monte Carlo simulation, and deep learning to analyze and predict Apple stock behavior using five years of historical data.
 
 <details>
-<summary><b>SEE WHAT'S UNDER THE HOOD</b></summary>
+<summary><b>TECHNICAL DETAILS</b></summary>
 
 <br>
 
-**THE GOAL:** Build a complete stock analysis pipeline - from data collection to ML predictions - learning the fundamentals of data science and machine learning.
+**GOAL:** Build a complete stock analysis pipeline, from data collection to ML predictions, to learn the fundamentals of data science and machine learning.
 
 **TECHNICAL ANALYSIS:**
 - RSI, MACD, Bollinger Bands, and moving averages for trend identification
@@ -341,13 +329,12 @@ A comprehensive financial analysis project combining technical indicators, risk 
 
 **ML PIPELINE:**
 - Bidirectional LSTM neural network for sequence pattern recognition
-- Random Forest ensemble model as baseline comparison
+- Random Forest ensemble model as a baseline
 - Monte Carlo simulation generating 1,000 probabilistic price scenarios
 
-**WHAT I LEARNED:**
+**KEY LEARNINGS:**
 - Financial data preprocessing and feature engineering
 - The gap between backtesting accuracy and real-world performance
-- Why everyone's first ML project involves stock prediction (and why it's humbling)
 
 **STACK:** Python | TensorFlow/Keras | scikit-learn | pandas | yfinance | matplotlib
 
@@ -355,7 +342,7 @@ A comprehensive financial analysis project combining technical indicators, risk 
 
 <div align="center">
 
-[![Repo](https://img.shields.io/badge/VIEW_REPO-16A085?style=for-the-badge&logo=github&logoColor=white)](./aapl-stock-analysis)
+[![Repo](https://img.shields.io/badge/VIEW_REPO-14213D?style=for-the-badge&logo=github&logoColor=white)](./aapl-stock-analysis)
 
 </div>
 
@@ -363,30 +350,20 @@ A comprehensive financial analysis project combining technical indicators, risk 
 
 ## CURRENTLY
 
-- **IEEE CIFEr 2026** submission pending. My Defender framework catches 11 types of banking fraud. Hopefully the reviewers don't find a 12th: "obviously overfitted."
-- **Open to work** - yes, this is my way of saying *please hire me*
-- Mass applying to jobs like my Kafka producer pushes messages - high throughput, hoping for at least one successful delivery
-- Still obsessing over the gap between "it works on my machine" and "it works in production"
-- Available immediately. Will deploy AI systems for coffee. Or money. Preferably both.
+- Open to AI engineering roles, including full-stack AI systems, RAG platforms, and cloud deployment
+- Focused on bridging the gap between development and production reliability
+- Available immediately
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
-## LET'S CONNECT
+## CONTACT
 
-I'm always down to talk about cloud architecture, AI systems that actually ship, why Kubernetes is simultaneously the best and worst thing ever - or **job opportunities** (seriously, my inbox is ready).
+I welcome conversations about cloud architecture, production AI systems, and job opportunities.
 
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/angelogustilo)
-[![Email](https://img.shields.io/badge/Email-16A085?style=for-the-badge&logo=gmail&logoColor=white)](mailto:angelogustilo19@gmail.com)
+[![Email](https://img.shields.io/badge/Email-14213D?style=for-the-badge&logo=gmail&logoColor=white)](mailto:angelogustilo19@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/angelogustilo19)
-
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-<div align="center">
-
-**"The best code is code that's running somewhere, doing something, for someone."**
 
 </div>
